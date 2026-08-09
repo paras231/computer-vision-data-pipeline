@@ -112,6 +112,8 @@ if not df.empty:
 try:
     import albumentations as A
  
+import utils.transport
+import utils.session
     if img_paths:
         img = None
         sample_img_path = None
